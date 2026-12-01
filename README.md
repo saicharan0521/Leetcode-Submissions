@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1201-ugly-number-iii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Prefix Sum
@@ -77,5 +78,30 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/3411-maximum-subarray-with-equal-products) |
+## Binary Search
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1201-ugly-number-iii) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
