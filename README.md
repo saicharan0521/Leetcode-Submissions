@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0268-missing-number](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0283-move-zeroes) |
+| [0643-maximum-average-subarray-i](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0713-subarray-product-less-than-k) |
 | [1202-smallest-string-with-swaps](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0643-maximum-average-subarray-i](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0713-subarray-product-less-than-k) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
