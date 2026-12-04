@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0268-missing-number](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0283-move-zeroes) |
+| [0713-subarray-product-less-than-k](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0713-subarray-product-less-than-k) |
 | [1202-smallest-string-with-swaps](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0713-subarray-product-less-than-k](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0713-subarray-product-less-than-k) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Stack
@@ -69,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0713-subarray-product-less-than-k](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0713-subarray-product-less-than-k) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 ## Two Pointers
 |  |
@@ -95,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0268-missing-number) |
+| [0713-subarray-product-less-than-k](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0713-subarray-product-less-than-k) |
 | [1201-ugly-number-iii](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1201-ugly-number-iii) |
 ## Combinatorics
 |  |
