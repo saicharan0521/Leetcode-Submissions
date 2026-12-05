@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0141-linked-list-cycle](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0141-linked-list-cycle) |
 | [0283-move-zeroes](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0283-move-zeroes) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0141-linked-list-cycle) |
 | [0268-missing-number](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0268-missing-number) |
 | [1202-smallest-string-with-swaps](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1202-smallest-string-with-swaps) |
 ## Bit Manipulation
@@ -148,4 +150,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1202-smallest-string-with-swaps) |
+## Linked List
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0141-linked-list-cycle) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
