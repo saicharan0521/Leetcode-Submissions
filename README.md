@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0856-score-of-parentheses](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0856-score-of-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Segment Tree
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0856-score-of-parentheses](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0856-score-of-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1202-smallest-string-with-swaps](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1202-smallest-string-with-swaps) |
 | [2301-match-substring-after-replacement](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/2301-match-substring-after-replacement) |
@@ -197,4 +199,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1992-find-all-groups-of-farmland) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0856-score-of-parentheses](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0856-score-of-parentheses) |
 <!---LeetCode Topics End-->
