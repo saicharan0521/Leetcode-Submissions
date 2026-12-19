@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0141-linked-list-cycle) |
 | [0283-move-zeroes](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0283-move-zeroes) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 ## String
@@ -106,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0856-score-of-parentheses](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0856-score-of-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1202-smallest-string-with-swaps](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1202-smallest-string-with-swaps) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2301-match-substring-after-replacement](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/2301-match-substring-after-replacement) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 ## Enumeration
