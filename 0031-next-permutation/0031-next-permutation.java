@@ -1,52 +1,46 @@
 class Solution {
-
-    void reverse(int[] nums,int left)
+    void reverse(int indx,int[] arr)
     {
-        int right = nums.length - 1;
-        while (left < right) {
-            int temp = nums[left];
-            nums[left] = nums[right];
-            nums[right] = temp;
-            left++;
-            right--;
+        int n = (indx+arr.length-1)/2;
+        int j = 0;
+        for(int i=indx;i<=n;i++)
+        {
+            int temp = arr[i];
+            arr[i] = arr[arr.length-j-1];
+            arr[arr.length-j-1]=temp;
+            j++;
         }
     }
-    public void nextPermutation(int[] nums) 
+    public void nextPermutation(int[] arr) 
     {
-        int pi = -1;
+        int indx = -1;
         int next = -1;
-        int n = nums.length;
-        for(int i=n-2;i>=0;i--)
+        for(int i=arr.length-1;i>0;i--)
         {
-            if(nums[i+1]>nums[i])
+            if(arr[i]>arr[i-1])
             {
-                pi = i;
+                indx = i-1;
                 break;
             }
+            
         }
-        // System.out.println(pi+" ");
-        if(pi!=-1)
+
+        if(indx!=-1)
         {
-            for(int i=pi+1;i<nums.length;i++)
+            for(int i=indx+1;i<arr.length;i++)
             {
-                if(nums[pi]<nums[i]&&(next==-1||nums[next]>=nums[i]))
+                if(arr[i]>arr[indx]&&(next==-1||arr[next]>=arr[i]))
+                {
                     next = i;
+                }
             }
-            // System.out.println(next+" ");
             if(next!=-1)
             {
-                int temp = nums[pi];
-                nums[pi] = nums[next];
-                nums[next] = temp;
+                int temp = arr[indx];
+                arr[indx] = arr[next];
+                arr[next]=temp;
             }
         }
-
-        if(pi==-1)
-        {
-            reverse(nums,0);
-        }
-        else
-            reverse(nums,pi+1);
-
+        reverse(indx+1,arr);
     }
 }
