@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [1901-find-a-peak-element-ii](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1901-find-a-peak-element-ii) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/2097-valid-arrangement-of-pairs) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0268-missing-number) |
 | [0713-subarray-product-less-than-k](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0713-subarray-product-less-than-k) |
 | [1201-ugly-number-iii](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1201-ugly-number-iii) |
+| [1901-find-a-peak-element-ii](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1901-find-a-peak-element-ii) |
 ## Combinatorics
 |  |
 | ------- |
@@ -219,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [1901-find-a-peak-element-ii](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1901-find-a-peak-element-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1992-find-all-groups-of-farmland) |
 ## Bracket Sequences
 |  |
