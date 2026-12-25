@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0031-next-permutation) |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0088-merge-sorted-array) |
 | [0268-missing-number](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0283-move-zeroes) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0268-missing-number](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0268-missing-number) |
 | [0713-subarray-product-less-than-k](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0713-subarray-product-less-than-k) |
 | [1201-ugly-number-iii](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1201-ugly-number-iii) |
