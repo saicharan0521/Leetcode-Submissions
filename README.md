@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0088-merge-sorted-array) |
 | [0268-missing-number](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0283-move-zeroes) |
+| [0410-split-array-largest-sum](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0410-split-array-largest-sum) |
 | [0523-continuous-subarray-sum](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0523-continuous-subarray-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0643-maximum-average-subarray-i](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0643-maximum-average-subarray-i) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0410-split-array-largest-sum](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0410-split-array-largest-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3693-climbing-stairs-ii](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/3693-climbing-stairs-ii) |
@@ -97,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0410-split-array-largest-sum](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0410-split-array-largest-sum) |
 | [0523-continuous-subarray-sum](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0523-continuous-subarray-sum) |
 | [0713-subarray-product-less-than-k](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0713-subarray-product-less-than-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -136,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0268-missing-number](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0268-missing-number) |
+| [0410-split-array-largest-sum](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0713-subarray-product-less-than-k](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0713-subarray-product-less-than-k) |
 | [1201-ugly-number-iii](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/1201-ugly-number-iii) |
@@ -242,4 +246,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0523-continuous-subarray-sum) |
+## Greedy
+|  |
+| ------- |
+| [0410-split-array-largest-sum](https://github.com/saicharan0521/Leetcode-Submissions/tree/master/0410-split-array-largest-sum) |
 <!---LeetCode Topics End-->
