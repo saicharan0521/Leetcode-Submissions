@@ -12,7 +12,6 @@ class Solution {
                 lst.add(nums[indx]);
                 lst.add(rem);
                 lst.add(nums[i]);
-                Collections.sort(lst);
                 res.add(lst);
             }
             set.add(nums[i]);
@@ -21,6 +20,7 @@ class Solution {
     }
     public List<List<Integer>> threeSum(int[] nums) 
     {
+        Arrays.sort(nums);
         List<List<Integer>> res = new ArrayList<>();
         HashSet<List<Integer>> set = new HashSet<>();
         for(int i=0;i<nums.length;i++)
